@@ -1,0 +1,38 @@
+# .gitignore para DotNetOllamaIntegration
+
+# Build e pasta de saída
+bin/
+obj/
+
+# Arquivos de configuração do usuário
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Arquivos de log
+*.log
+
+# Arquivos de pacotes
+*.nupkg
+# Pasta de pacotes
+packages/
+
+# Arquivos de configuração do Visual Studio Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos de backup
+*.bak
+
+# Arquivos de dependências
+project.lock.json
+project.fragment.lock.json
+
+# Arquivos de diretório
+.DS_Store
+Thumbs.db
+/.vs/DotNetOllamaIntegration/FileContentIndex
